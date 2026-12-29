@@ -1,7 +1,7 @@
 url: https://immihub.immigration.gov.fj/FIDPortal/welcome
-status: down
-code: 0
-responseTime: 0
-lastUpdated: 2026-12-29T13:15:37.147Z
+status: up
+code: 200
+responseTime: 202
+lastUpdated: 2026-12-29T20:47:17.581Z
 startTime: 2026-10-22T11:49:33.961Z
 generator: Upptime <https://github.com/upptime/upptime>
